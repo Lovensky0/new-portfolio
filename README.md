@@ -1,2 +1,6 @@
 # new-portfolio
-A new website for my portfolio. This is written in Astro.
+
+A new website for my portfolio.
+
+## Languages & files extensions used:
+* JSON 
